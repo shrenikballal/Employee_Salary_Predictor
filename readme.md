@@ -74,8 +74,8 @@ Six distinct model architectures were evaluated using cross-validation and split
 1. Clone & Set Up Environment 
 # Clone repository
 ```bash
-git clone [https://github.com/your-username/employee-salary-predictor.git](https://github.com/your-username/employee-salary-predictor.git)
-cd employee-salary-predictor
+git clone [https://github.com/shrenikballal/Employee_Salary_Predictor.git](https://github.com/shrenikballal/Employee_Salary_Predictor.git)
+cd Employee_Salary_Predictor
 
 # Create and activate virtual environment
 python -m venv venv
